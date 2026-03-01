@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor & Carbón | Parrilla Moderna</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Sabor & Carbón</div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#inicio" class="nav-link">Inicio</a></li>
+            <li><a href="#menu" class="nav-link">Menú</a></li>
+            <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+            <li><a href="#contacto" class="nav-link nav-button">Reservar</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>El auténtico sabor de la brasa</h1>
+            <p>Cocina de fuego, ingredientes locales y un ambiente inolvidable.</p>
+            <a href="#menu" class="btn-primary">Ver Menú</a>
+        </div>
+    </section>
+
+    <section id="menu" class="section-padding">
+        <h2 class="section-title">Platos Estrella</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Costillas BBQ">
+                <div class="menu-info">
+                    <h3>Costillas Ahumadas</h3>
+                    <p>Cocinadas lentamente por 12 horas con nuestra salsa secreta.</p>
+                    <span class="price">$18.00</span>
+                </div>
+            </div>
+             <div class="menu-item">
+                <img src="https://i.pinimg.com/736x/5c/0f/00/5c0f00593b0bc924ee80a1a849533417.jpg" alt="Hamburguesa Gourmet">
+                <div class="menu-info">
+                    <h3>La "Carbón Burger"</h3>
+                    <p>200g de carne Angus, queso ahumado, cebolla caramelizada.</p>
+                    <span class="price">$14.50</span>
+                </div>
+            </div>
+             <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Ensalada César a la parrilla">
+                <div class="menu-info">
+                    <h3>César a la Parrilla</h3>
+                    <p>Lechuga romana asada, aderezo casero, parmesano y crutones.</p>
+                    <span class="price">$12.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<section id="nosotros" class="section-padding">
+    <div class="container">
+        <h2 class="section-title">Nuestra Historia</h2>
+        <p>En Sabor & Carbón, nos especializamos en ofrecer los mejores platos de parrilla con ingredientes frescos y locales. Nuestra pasión por la cocina tradicional nos ha llevado a crear un ambiente acogedor donde cada visita es una experiencia única.</p>
+    </div>
+</section>
+
+
+    <section id="contacto" class="section-padding contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Visítanos</h2>
+                <p>Estamos listos para recibirte con la mejor atención.</p>
+                <ul>
+                    <li><strong>Dirección:</strong> Av. Principal #123, Ciudad</li>
+                    <li><strong>Horario:</strong> Mar-Dom: 12:00 PM - 10:00 PM</li>
+                    <li><strong>Teléfono:</strong> (555) 123-4567</li>
+                </ul>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <h2>Haz tu reserva o contáctanos</h2>
+                
+    <form name="contacto-restaurante" method="POST" data-netlify="true" class="contact-form">
+        <input type="hidden" name="form-name" value="contacto-restaurante" />
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required placeholder="tucorreo@ejemplo.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje o detalles de reserva:</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required placeholder="¿Cuántas personas? ¿Fecha?"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">Enviar Solicitud</button>
+                </form>   </div> 
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sabor & Carbón. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
